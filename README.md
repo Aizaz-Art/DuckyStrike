@@ -185,11 +185,3 @@ DuckyStrike covers **16+ MITRE ATT&CK techniques** across the complete attack li
     </tr>
   </tbody>
 </table>
-
----
-
-## 🏗️ Attack Architecture
-
-<p align="center">
-  <img src="https://via.placeholder.com/800x400/1a1a2e/ffffff?text=DuckyStrike+Attack+Architecture+Diagram" alt="Architecture Diagram" width="800">
-</p>
