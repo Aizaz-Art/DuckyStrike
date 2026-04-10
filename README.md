@@ -37,29 +37,6 @@ This project is intended **exclusively** for:
 
 **Do NOT use this software on any system you do not own or have explicit written permission to test.** Unauthorized access to computer systems is illegal and may result in criminal prosecution. The author assumes no responsibility for misuse of this code.
 
----
-
-## 📖 Table of Contents
-
-- [Overview](#-overview)
-- [MITRE ATT&CK Mapping](#-mitre-attck-mapping)
-- [Attack Architecture](#-attack-architecture)
-- [Features](#-features)
-- [Installation](#-installation)
-- [Usage Guide](#-usage-guide)
-  - [1. Lab Setup](#1-lab-setup)
-  - [2. Configure the Payload](#2-configure-the-payload)
-  - [3. Start C2 Listeners](#3-start-c2-listeners)
-  - [4. Deploy the Payload](#4-deploy-the-payload)
-  - [5. Process Exfiltrated Data](#5-process-exfiltrated-data)
-- [Project Structure](#-project-structure)
-- [Detection & Defense](#-detection--defense)
-- [FAQ](#-faq)
-- [Contributing](#-contributing)
-- [Acknowledgments](#-acknowledgments)
-- [License](#-license)
-
----
 
 ## 📋 Overview
 
@@ -185,3 +162,34 @@ DuckyStrike covers **16+ MITRE ATT&CK techniques** across the complete attack li
     </tr>
   </tbody>
 </table>
+
+## 📦 Installation
+
+### Prerequisites
+
+| Component | Version | Purpose |
+|-----------|---------|---------|
+| **Python** | 3.8+ | C2 listener and SAM decoder |
+| **PowerShell** | 5.1+ | Attack payload (built into Windows 10/11) |
+| **Netcat** | Any | Reverse shell listener |
+| **impacket** | Latest | SAM hash extraction (optional) |
+
+### Attacker Setup
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Aizaz-Art/DuckyStrike.git
+cd DuckyStrike
+```
+```bash
+# 2. Install dependencies
+sudo apt update
+sudo apt install python3 netcat-openbsd python3-impacket -y
+```
+```bash
+# 4. Make scripts executable and Run
+chmod +x listener.py decode_sam.py
+sudo python3 listener.py
+```
+
+
